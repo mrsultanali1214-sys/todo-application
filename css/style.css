@@ -189,3 +189,103 @@ button {
     padding: 22px;
     color: #64748b;
 }
+
+
+/* TABLET RESPONSIVE DESIGN */
+
+@media screen and (max-width: 768px) {
+
+    .container {
+        margin: 20px auto;
+        padding: 0 15px;
+    }
+
+    form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .form-group {
+        width: 100%;
+    }
+
+    .add-btn {
+        width: 100%;
+    }
+
+    .task-item {
+        flex-wrap: wrap;
+    }
+
+    .task-name {
+        min-width: 60%;
+    }
+
+    .actions {
+        margin-left: auto;
+    }
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media screen and (max-width: 480px) {
+
+    .header {
+        padding: 25px 15px;
+    }
+
+    .header h1 {
+        font-size: 25px;
+    }
+
+    .container {
+        padding: 0 10px;
+    }
+
+    .task-form,
+    .tasks-section {
+        padding: 16px;
+    }
+
+    h2 {
+        font-size: 19px;
+    }
+
+    .filters {
+        gap: 6px;
+    }
+
+    .filter-btn {
+        flex: 1;
+        padding: 9px 5px;
+        font-size: 12px;
+    }
+
+    .task-item {
+        gap: 8px;
+        padding: 14px 5px;
+    }
+
+    .task-name {
+        min-width: 65%;
+        font-size: 13px;
+    }
+
+    .priority {
+        font-size: 11px;
+        padding: 4px 9px;
+    }
+
+    .due-date {
+        font-size: 12px;
+    }
+
+    .actions {
+        width: 100%;
+        justify-content: flex-end;
+    }
+
+    .footer {
+        font-size: 13px;
+    }
+}
